@@ -1,3 +1,3 @@
 * [Home](Home)
-    * [Second page](second page)
-    * [second page](second page)
+    * [Second page](second_page)
+    * [second page](second_page)
